@@ -1,27 +1,25 @@
-[Home](home.md)
+[Home](Home.md)
 <details>
-<summary>Client</summary>
+<summary>
+    <a href="Installation.md">Installation</a>
+</summary>
 
-> - [Installation and setup]() 
-> - [Usage]() 
-> - [Configuration]() 
+> - [Client](Installation.md#client) 
+> - [Server]()
 </details>
 <details>
-<summary>Server</summary>
+<summary>
+    <a href="Usage.md">Usage</a>
+</summary>
 
-><details>
-><summary>Mod</summary>
->
->> - [Installation and setup]() 
->> - [Usage]() 
->> - [Configuration]() 
-></details>
-><details>
-><summary>Plugin</summary>
->
->> - [Installation and setup]() 
->> - [Usage]() 
->> - [Configuration]() 
-></details>
+> - [Client]()
+> - [Server]()
 </details>
+<details>
+<summary>
+    <a href="Configuration.md">Configuration</a>
+</summary>
 
+> - [Client]()
+> - [Server]()
+</details>
