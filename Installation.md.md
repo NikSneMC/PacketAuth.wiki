@@ -5,10 +5,8 @@ Then copy the [Packet Auth mod](https://modrinth.com/plugin/packetauth/versions?
 
 # Bukkit/Spigot/Paper/Purpur/Folia
 Make sure you put the [Packet Auth plugin](https://modrinth.com/plugin/packetauth/versions?l=bukkit) jar into the `/plugins` folder of your server.
-### Notes:
-**Note that you need [mod](#fabricquilt) installed on your client when using the Bukkit/Spigot/Paper/Purpur/Folia version of Packet Auth on the server!**
 # BungeeCord/WaterFall
 Make sure you put the [Packet Auth plugin](https://modrinth.com/plugin/packetauth/versions?l=bukkit) jar into the `/plugins` folder of your proxy.
-### Notes: 
-1. **You need [mod](#fabricquilt) installed on your client when using the BungeeCord/WaterFall version of Packet Auth on the proxy**
-2. **You should not install the plugin on servers on the network!**
+# Notes: 
+1. **You need [mod](#fabricquilt) installed on your client!**
+2. **No need to install the plugin on network servers when using the BungeeCord/WaterFall version!**
