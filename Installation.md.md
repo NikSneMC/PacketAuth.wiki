@@ -1,5 +1,5 @@
 # Fabric/Quilt
-For the Fabric or Quilt version of the mod, you need to have the [Fabric Loader](https://fabricmc.net/use/) or [Quilt loader](https://quiltmc.org/install/) installed on your client/server.
+For the Fabric / Quilt version of the mod, you need to have the [Fabric Loader](https://fabricmc.net/use/) / [Quilt loader](https://quiltmc.org/install/) installed on your client / server.
 <br>
 Then copy the [Packet Auth mod](https://modrinth.com/plugin/packetauth/versions?l=fabric) to the mods folder. The mods folder is located in `/mods`.
 
