@@ -1,7 +1,7 @@
 [Home](Home.md)
 <details>
 <summary>
-    <a href="Installation.md">Installation</a>
+    <a href="Installation">Installation</a>
 </summary>
 
 > - [Fabric/Quilt](Installation#fabricquilt) 
