@@ -10,6 +10,4 @@ We welcome contributions and feedback from the community. If you have ideas, bug
 
 Thank you for using Packet Auth and for your contributions to the project!
 
-*Insert a beautiful image or logo that represents the project here*
-
 Hope you like this template for the homepage! Feel free to ask if you have any other questions!
