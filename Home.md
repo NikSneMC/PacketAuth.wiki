@@ -9,5 +9,3 @@ Packet Auth is a plugin and mod for Minecraft that provides network packet-based
 We welcome contributions and feedback from the community. If you have ideas, bug fixes, or new features, feel free to create a pull request or leave feedback in the Issues section.
 
 Thank you for using Packet Auth and for your contributions to the project!
-
-Hope you like this template for the homepage! Feel free to ask if you have any other questions!
