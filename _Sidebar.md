@@ -1,25 +1,11 @@
-[Home](Home.md)
-<details>
-<summary>
-    <a href="Installation">Installation</a>
-</summary>
-
-> - [Fabric/Quilt](Installation#fabricquilt) 
-> - [Bukkit/Spigot/Paper/Purpur](Installation#bukkitspigotpaperpurpurfoliabungeecordwaterfall)
-</details>
-<details>
-<summary>
-    <a href="Usage">Usage</a>
-</summary>
-
-> - [Client]()
-> - [Server]()
-</details>
-<details>
-<summary>
-    <a href="Configuration">Configuration</a>
-</summary>
-
-> - [Client]()
-> - [Server]()
-</details>
+# Contents
+- **[Home](Home)**
+- **[How it works](How-It-Works)**
+# Setup
+- **[Installation](Installation)**
+  - **[Fabric/Quilt](Installation#fabricquilt)**
+  - **[Bukkit/Spigot/Paper/Purpur](Installation#bukkitspigotpaperpurpurfoliabungeecordwaterfall)**
+- **[Configuration](Configuration)**
+  - **[Client]()**
+  - **[Server]()**
+<!-- # Guides -->
