@@ -8,3 +8,5 @@
 - **[Configuration](Configuration)**
   - **[Client](Configuration#client)**
   - **[Server](Configuration#server)**
+    - **[Default](Configuration#default-configuration-configyml)**
+    - **[With comments](Configuration#all-possible-fields-with-my-comments)**
