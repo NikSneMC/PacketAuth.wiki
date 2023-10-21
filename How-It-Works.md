@@ -1,4 +1,6 @@
-# Client
+# How it works
+
+## Client
 - **Client is connecting to the server**
   - **Mod sends protocol version and token(if exists)**
 
@@ -6,7 +8,7 @@
 - **Packet received**
   - **Mod puts it into it's config**
 
-# Server
+## Server
 - **Player is logging in**
   - **Adding player nick to _outdated list_** 
   - **Server schedules next operations**
