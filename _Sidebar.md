@@ -1,11 +1,11 @@
-[# Contents](Home)
+# [Contents](Home)
 
 - **[Home](Home)**
 - **[How it works](How-It-Works)**
   - **[Client](How-It-Works#client)**
   - **[Server](How-It-Works#server)**
 
-[# Setup](Installation)
+# [Setup](Installation)
 - **[Installation](Installation)**
 - **[Configuration](Configuration)**
   - **[Client](Configuration#client)**
