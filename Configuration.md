@@ -1,9 +1,11 @@
-# Client
+# Configuration
+
+## Client
 **All configuration is stored in _tokens.yml_ file into _config/PacketAuth_ directory, but I recommend you using token field on the "Add (Edit) server" screen**
 
-# Server
+## Server
 ### Default configuration (config.yml)
-```yml
+```yaml
 config.version: "1.6.2"
 
 kick.outdated: "&cYou need &aPacket Auth %version% or never &cto play on this server!"
@@ -18,10 +20,9 @@ tokengen.enabled: "true"
 tokengen.length: "4096"
 tokengen.symbols: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 ```
-<br>
 
 ### All possible fields with my comments
-```yml
+```yaml
 # DON'T TOUCH IT!
 config.version: "1.6.2"
 
